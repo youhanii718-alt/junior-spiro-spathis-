@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<link
+			rel="stylesheet"
+			href="style.css"
+		/>
+		<title>Document</title>
+	</head>
+	<body>
+		<div class="contanier">
+			<div class="contents">
+				<div class="face logo">
+					<div class="logo-image">
+						<img src="./images/BackgroundEraser_20250906_175959572.png" />
+					</div>
+				</div>
+				<div class="face content">
+					<div class="text-contect">
+						<h2><span>Spiro</span> Spathis</h2>
+						<p>
+							Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorem
+							dolores voluptas iure eligendi, recusandae atque cupiditate ex.
+							Placeat fugiat quo sint inventore saepe quod labore iure qui,
+							praesentium eius nesciunt!
+						</p>
+					</div>
+					<div class="image">
+						<img src="./images/BackgroundEraser_20250906_175431058.png" />
+					</div>
+				</div>
+			</div>
+		</div>
+		<script>
+			const contents = document.querySelector('.contents');
+			const logo = document.querySelector('.logo');
+			const content = document.querySelector('.content');
+
+			logo.addEventListener('click', () => {
+                contents.classList.add('active'); 
+			});
+			content.addEventListener('click', () => {
+                contents.classList.remove('active');
+			});
+		</script>
+	</body>
+</html>

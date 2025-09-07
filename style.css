@@ -1,0 +1,109 @@
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(4deg,#000000,#013d30);
+}
+
+.contents{
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 1s ease-in-out;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.contents.active{
+    animation: flip 1s ease-in-out forwards;
+}
+
+.contents:not(.active) {
+  animation: flipBack 1s ease-in-out forwards;
+}
+
+@keyframes flip {
+  0% {
+    transform: rotateY(0deg) scale(1);
+    box-shadow: 0px 0px 20px rgba(4, 202, 143, 0.3);
+  }
+  100% {
+    transform: rotateY(180deg) scale(1);
+    box-shadow: 0px 0px 20px rgba(4, 202, 143, 0.3);
+  }
+}
+
+@keyframes flipBack {
+  0% {
+      transform: rotateY(180deg) scale(1);
+    }
+    100% {
+      transform: rotateY(0deg) scale(1);
+  }
+}
+
+.face{
+    backface-visibility: hidden;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 5%;
+    left: 25%;
+    transform: rotateY(0deg);
+}
+.logo-image{
+    width: 350px;
+    height: 350px;
+    box-sizing: border-box;
+    padding: 40px;
+    box-shadow: 0px 0px 50px #04ca8f;
+    background: linear-gradient(135deg, #00ffb3, #378071);
+    border-radius: 50%;
+}
+.content{
+    max-width: 700px;
+    height: 350px;
+    padding: 20px;
+    border: 0px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 50px #04ca8f;
+    background: linear-gradient(45deg,#487169,#00ffb3);
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    gap: 10px;
+    transform: rotateY(-180deg);
+}
+
+.content h2{
+    font-size: 48px;
+    color: #ffffff;
+    font-weight: 800;
+}
+
+
+h2 span{
+    color: #013d30;
+}
+
+p{
+    color: #ffffff;
+    font-size: large;
+    font-weight: 600;
+    line-height: 35px;
+    width: 450px;
+    padding: 15px 0;
+}
+
+.image{
+    width: 350px;
+    height: 400px;
+    position: relative;
+    left: -60px;
+}
+img{
+    height: 100%;
+}
